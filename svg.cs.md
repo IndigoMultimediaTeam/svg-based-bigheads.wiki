@@ -1,5 +1,5 @@
 # Struktura avatara z pohledu grafika
-Výsledný avatar vznikne složením jednotlivých vrstev dle složky [bigheads-parts](../../src/svgs/bigheads-parts/). Všechny obrázky mají stejné rozměry s průhledným pozadím.
+Výsledný avatar vznikne složením jednotlivých vrstev dle složky [bigheads-parts](../src/svgs/bigheads-parts/). Všechny obrázky mají stejné rozměry s průhledným pozadím.
 Složky odpovídají vrstvám a soubory v nich pak jednotlivým možnostem (ve skutečnosti i soubory v kořenovém adresáři jsou chápány jako vrstva s jednou možností). Soubory by mněly být pojmenovány dle vzoru `*.sub.svg` (hvězdička odpovídá pojmenování dané možnosti).
 
 ***
@@ -10,7 +10,7 @@ hat
 ```
 Ukázková struktura souborů odpovídající vrstvě **hat** s možnostmi **turban** a **beanie** („prázdnou” možnost lze dodefinovat, viz níže)
 ***
-Kromně souborů lze možnosti vrstev/avatara přizpůsobit pomocí souboru [parts_initial.json](../../src/svgs/parts_initial.json). Tento soubor obsahuje klíče `colors`, `safe_layers` a `parts`.
+Kromně souborů lze možnosti vrstev/avatara přizpůsobit pomocí souboru [parts_initial.json](../src/svgs/parts_initial.json). Tento soubor obsahuje klíče `colors`, `safe_layers` a `parts`.
 
 ***
 ```json
@@ -51,7 +51,7 @@ Pomocí `colors` se určují barvy, které se mají interpretovat jako dynamick�
 
 ***
 
-![](../../raw/dev-1.0.Sx/docs/images/layers.jpg)
+![](../raw/dev-1.0.Sx/docs/images/layers.jpg)
 Náčrt řazení vrstev
 
 ***
@@ -68,4 +68,4 @@ hair
 Ukázková struktura soborů reprezentující hypotetické vlasy zasahující do všech tří „oblastí”
 ***
 
-Poslední klíč `parts` slouží jako základ všech výsledných možností. Tedy po zpracování `svg` souborů bude obsahovat všechny kombinace pro pšechny vrstvy (viz pro ukázku současný  [parts.json](../../src/svgs/parts.json)). Každopádně v [parts_initial.json](../../src/svgs/parts_initial.json) tento klíč slouží k zaregistrování možnosti `"none"` vrstva nemusí být použita (↔avatar jej nemusí obsahovat). Všechny `"none"` možnosti by tedy měli odpovídat i volitelným vrstvám v klíči `safe_layers`.
+Poslední klíč `parts` slouží jako základ všech výsledných možností. Tedy po zpracování `svg` souborů bude obsahovat všechny kombinace pro pšechny vrstvy (viz pro ukázku současný  [parts.json](../src/svgs/parts.json)). Každopádně v [parts_initial.json](../src/svgs/parts_initial.json) tento klíč slouží k zaregistrování možnosti `"none"` vrstva nemusí být použita (↔avatar jej nemusí obsahovat). Všechny `"none"` možnosti by tedy měli odpovídat i volitelným vrstvám v klíči `safe_layers`.
